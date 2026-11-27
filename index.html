@@ -1,76 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turismosv | Tu mejor opcion para tus viajes</title>
+    <meta name="description" content="..." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Figtree:wght@400;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turismosv</title>
-    <meta name="description" content="...">
-    
-<link rel="stylesheet" href="css/estilos.css">
-</head>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
 
-<body>
+  <body>
+    <div class="grid-container">
+      <header class="header">
+        <nav class="navbar">
+          <a href="index.html" class="logo">Inicio</a>
+          <ul class="nav-links">
+            <li><a href="destinos.html">Destinos</a></li>
+            <li><a href="favoritos.html">Favoritos</a></li>
+            <li>
+              <a href="planifica.html" class="nav-cta">Planifica tu viaje</a>
+            </li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+          </ul>
+        </nav>
+      </header>
+      <aside class="aside">
+        <h1>Tu guia para recorrer las 7 regiones de El Salvador</h1>
 
-        
-    <header class="header">
-         <nav class="navbar">
-                <a href="index.html" class="logo">Inicio</a>
+        <p>
+          Siete regiones y catorce destinos para empezar, de las cascadas de la
+          Ruta de las Flores a las playas del Golfo de Fonseca.
+        </p>
 
-                <ul class="nav-links">
-                    <li><a href="destinos.html">Destinos</a></li>
-                    <li><a href="favoritos.html">Favoritos</a></li>
-                    <li><a href="planifica.html">Planifica tu viaje</a></li>
-                    <li><a href="nosotros.html">Nosotros</a></li>
-                </ul>
-            </nav>
-        </header>
+        <form class="buscador" role="search" action="destino.html" method="get">
+          <label for="q">
+            Busca algun destino o categoria en la que te encuentres interesado
+          </label>
 
-        <main>
-            <h1>Tu guia para recorrer las 7 regiones de El Salvador</h1>
+          <div class="fila">
+            <input
+              type="search"
+              id="q"
+              name="q"
+              placeholder="Busca tu destino ideal"
+            />
 
-            <p>
-                Siete regiones y catorce destinos para empezar, de las cascadas de la Ruta de las Flores a las playas del
-                Golfo de Fonseca.
-            </p>
-
-            <form class="buscador" role="search" 
-            action="destino.html" method="get">
-
-                <label for="q">
-                    Busca algun destino o categoria en la que te encuentres interesado
-                </label>
-    
-
-        <div class="fila">
-            <input 
-                 type="search" 
-                 id="q"
-                    name="q"
-            placeholder="Busca tu destino ideal">
-
-            <button class="boton" type="submit">
-                Buscar
-            </button>
-        </div>
+            <button class="boton" type="submit">Buscar</button>
+          </div>
         </form>
 
         <p>La funcion se activara al...</p>
 
         <div>
-            <a class="boton-planificar" href="planifica.html">
-                Planifica tu viaje
-            </a>
+          <a class="boton-planificar" href="planifica.html">
+            Planifica tu viaje
+          </a>
         </div>
-        </main>
+      </aside>
+      <main class="main">
+        <figure>
+          <img class="paisaje"
+            src="Datos/img/destinos/surfcity.jpg"
+            alt="Imagen de suft city"
+          />
+          <figcaption class="pie-figura">
+            Disfruta de un viaje inolvidable
+          </figcaption>
+        </figure>
+      </main>
 
-
-    <footer>
+      <footer class="footer">
         <p>
-            &copy; 2026 turismosv · Proyecto del curso 
-            Desarrollo Web Full Stack Junior
+          &copy; 2026 turismosv · Proyecto del curso Desarrollo Web Full Stack
+          Junior
         </p>
-    </footer>
-</body>
-
+      </footer>
+    </div>
+  </body>
 </html>
