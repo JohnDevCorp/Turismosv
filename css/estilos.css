@@ -168,7 +168,7 @@ aside {
     transform 0.1s;
 }
 .boton:hover {
-  background: var(--blanco);
+  background: var(--azul-oscuro);
   border-color: var(--blanco);
   color: var(--blanco);
 }
@@ -176,8 +176,8 @@ aside {
   transform: scale(0.98);
 }
 .boton:disabled {
-  background: var(--blanco);
-  border-color: var(--blanco);
+  background: var(--azul-oscuro);
+  border-color: var(--azul-oscuro);
   color: var(--pizarra);
   cursor: not-allowed;
 }
