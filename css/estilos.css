@@ -133,17 +133,17 @@ aside {
 }
 
 .buscador .fila {
-  display: flex;
-  width: 100%;
-  max-width: 440px;
-  gap: 8px;
-  background-color: var(--blanco);
-  padding: 8px;
-  border-radius: 14px;
+    display: flex;
+    width: 100%;
+    max-width: 440px;
+    gap: 8px;
+    background-color: var(--blanco);
+    padding: 8px;
+    border-radius: 14px;
 }
 
 .search {
-  border-style: none;
+    border-style: none;
 }
 
 /* Botón del buscador */
@@ -257,4 +257,107 @@ main {
   grid-area: footer;
   background-color: var(--azul-oscuro);
   color: var(--blanco);
+}
+
+/* Estilos de la página Nosotros */
+.nosotros-seccion {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.nosotros-seccion h1,
+.nosotros-seccion h2 {
+  color: var(--azul-oscuro);
+}
+
+.nosotros-seccion h2 {
+  margin-bottom: 25px;
+}
+
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.nosotros-tarjeta {
+  display: block;
+  background-color: #d6e6ee;
+  border: 2px solid var(--azul-oscuro);
+  border-radius: 15px;
+  padding: 40px 20px;
+  min-height: 180px;
+  text-align: center;
+  color: var(--azul-oscuro);
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.nosotros-tarjeta:hover {
+  background-color: #c3dbea;
+}
+
+.nosotros-tarjeta h3 {
+  color: var(--azul-oscuro);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.nosotros-tarjeta p {
+  color: #41566f;
+  font-size: 17px;
+}
+
+.nosotros-grid > .nosotros-tarjeta:nth-child(5) {
+  grid-column: 1 / -1;
+  width: calc(50% - 15px);
+  justify-self: center;
+}
+
+.nosotros-detalles {
+  margin-top: 30px;
+}
+
+.nosotros-detalle {
+  display: none;
+  min-height: 220px;
+  padding: 25px;
+  background-color: #f4f8fc;
+  border: 2px solid var(--azul-oscuro);
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+
+.nosotros-detalle:target {
+  display: block;
+}
+
+.nosotros-informacion {
+  background-color: var(--blanco);
+  border-top: 1px solid #cbd8e1;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.nosotros-informacion h2 {
+  color: var(--azul-oscuro);
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.nosotros-informacion p {
+  color: #41566f;
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.nosotros-informacion a {
+  color: #41566f;
+  text-decoration: none;
+}
+
+.nosotros-informacion a:hover {
+  text-decoration: underline;
 }
