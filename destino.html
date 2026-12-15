@@ -1,34 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Destino | TurismoSV</title>
-    <meta name="description" content="...">
-
-    <link rel="stylesheet" href="css/estilos.css">
-</head>
-
-<body>
-    <header>
-
-        <nav class="navbar">
-            <a href="index.html" class="logo">Inicio</a>
-<ul class="nav-links">
- <li><a href="destinos.html">Destinos</a></li>
- <li><a href="favoritos.html">Favoritos</a></li>
- <li><a href="planifica.html">Planifica tu viaje</a></li>
- <li><a href="nosotros.html">Nosotros</a></li>
- </ul>
-        </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalle del destino | TurismoSV</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body onload="cargarDetalle()">
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Inicio</a>
+        <ul class="nav-links">
+          <li><a href="destinos.html" aria-current="page">Destinos</a></li>
+          <li><a href="favoritos.html">Favoritos</a></li>
+          <li><a href="planifica.html">Planifica tu viaje</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+      </nav>
     </header>
-    <main>
-        <!-- contenido propio de cada página -->
-    </main>
-    <footer>
-        <p>&copy; 2026 turismosv · Proyecto del curso Desarrollo Web Full Stack Junior</p>
-    </footer>
-</body>
 
+    <main class="detalle-main">
+      <article class="ficha-destino">
+        <img class="ficha-imagen" id="detalle-imagen" src="Datos/img/destinos/surfcity.jpg" alt="">
+        <div class="ficha-encabezado">
+          <span class="etiqueta" id="detalle-region"></span>
+          <h1 id="detalle-nombre">Cargando...</h1>
+          <p id="detalle-lugar"></p>
+        </div>
+        <div class="ficha-cuerpo">
+          <div>
+            <h2>Sobre este lugar</h2>
+            <p id="detalle-descripcion"></p>
+            <h2>Qué hacer</h2>
+            <ul id="detalle-que-hacer"></ul>
+          </div>
+          <aside class="info-practica">
+            <h2>Información práctica</h2>
+            <dl>
+              <dt>Horario</dt><dd id="detalle-horario"></dd>
+              <dt>Precio</dt><dd id="detalle-precio"></dd>
+              <dt>Cómo llegar</dt><dd id="detalle-llegar"></dd>
+              <dt>Clima ahora</dt><dd id="detalle-clima">Cargando clima...</dd>
+            </dl>
+          </aside>
+        </div>
+        <a class="enlace-mas" href="destinos.html">← Volver a destinos</a>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 TurismoSV · Proyecto del curso Desarrollo Web Full Stack Junior</p>
+    </footer>
+    <script src="js/destino.js"></script>
+  </body>
 </html>

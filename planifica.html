@@ -5,30 +5,98 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Planifica tu viaje | TurismoSV</title>
-    <meta name="description" content="...">
-
-<link rel="stylesheet" href="css/estilos.css">
+    <meta name="description" content="Planifica y guarda tus viajes por El Salvador.">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
-<body>
-    <header>
-
+<body onload="cargarViajes()">
+    <header class="header">
         <nav class="navbar">
             <a href="index.html" class="logo">Inicio</a>
-<ul class="nav-links">
- <li><a href="destinos.html">Destinos</a></li>
- <li><a href="favoritos.html">Favoritos</a></li>
- <li><a href="planifica.html">Planifica tu viaje</a></li>
- <li><a href="nosotros.html">Nosotros</a></li>
- </ul>
+            <ul class="nav-links">
+                <li><a href="destinos.html">Destinos</a></li>
+                <li><a href="favoritos.html">Favoritos</a></li>
+                <li><a href="planifica.html" aria-current="page">Planifica tu viaje</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+            </ul>
         </nav>
     </header>
-    <main>
-        <!-- contenido propio de cada página -->
+
+    <main class="planifica-main">
+        <section class="planifica-seccion">
+            <h1>Planifica tu viaje</h1>
+            <p>Guarda los viajes que quieres hacer en El Salvador.</p>
+
+            <div class="planifica-grid">
+                <div class="formulario-viaje">
+                    <h2 id="titulo-form">Nuevo viaje</h2>
+                    <div class="campo-viaje">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" placeholder="Ej.: Ana López">
+                    </div>
+                    <div class="campo-viaje">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" placeholder="nombre@correo.com">
+                    </div>
+                    <div class="campo-doble-viaje">
+                        <div class="campo-viaje">
+                            <label for="llegada">Fecha de llegada</label>
+                            <input type="date" id="llegada">
+                        </div>
+                        <div class="campo-viaje">
+                            <label for="personas">Número de personas</label>
+                            <input type="number" id="personas" min="1" max="20" value="2">
+                        </div>
+                    </div>
+                    <div class="campo-viaje">
+                        <label for="region">Región que quieres visitar</label>
+                        <select id="region">
+                            <option value="">Elige una región</option>
+                            <option>Ruta de las Flores</option>
+                            <option>Santa Ana y Lago de Coatepeque</option>
+                            <option>Costa del Bálsamo</option>
+                            <option>Suchitoto y el norte</option>
+                            <option>Ruta de Paz</option>
+                            <option>San Salvador y alrededores</option>
+                            <option>Oriente y Golfo de Fonseca</option>
+                        </select>
+                    </div>
+                    <div class="campo-viaje">
+                        <label for="comentarios">Comentarios</label>
+                        <textarea id="comentarios" rows="3" placeholder="Ej.: viajo con niños"></textarea>
+                    </div>
+                    <div class="botones-formulario">
+                        <button type="button" class="boton" id="boton-guardar" onclick="guardarViaje()">Guardar viaje</button>
+                        <button type="button" class="boton boton-claro" id="boton-cancelar" onclick="cancelarEdicion()" hidden>Cancelar</button>
+                    </div>
+                    <p id="mensaje-form" class="mensaje-viaje"></p>
+                </div>
+
+                <aside class="consejos-viaje">
+                    <h2>Consejos de viaje</h2>
+                    <ul>
+                        <li><strong>Mejor época:</strong> noviembre a abril.</li>
+                        <li><strong>Moneda:</strong> dólar estadounidense.</li>
+                        <li><strong>Protector solar:</strong> indispensable en playas y volcanes.</li>
+                        <li><strong>Calzado cómodo:</strong> útil para senderos y calles empedradas.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="planifica-seccion">
+            <h2>Mis viajes</h2>
+            <p id="mensaje-lista" class="mensaje-viaje"></p>
+            <p id="total-personas" class="mensaje-viaje"></p>
+            <div id="lista-viajes" class="viajes-lista"></div>
+        </section>
     </main>
-    <footer>
+
+    <footer class="footer">
         <p>&copy; 2026 TurismoSV · Proyecto del curso Desarrollo Web Full Stack Junior</p>
     </footer>
+
+    <script src="js/viajes.js"></script>
 </body>
 
 </html>
